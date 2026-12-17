@@ -44,12 +44,29 @@ In Question 5, use shipping month to identify when the work occurred. November 2
 
 ## Assignment 3 · Power BI walkthrough
 
-Open [the transportation report](pbi/transportation.pbix) in Power BI Desktop.
+**[Download the Power BI dashboard (.pbix, 4.4 MB)](https://raw.githubusercontent.com/marcorocha-nam/OM621-Assignments/main/pbi/transportation.pbix)**
 
-1. On **Overview**, select 2024. Compare the cost bars by mode and region, then check the city cards for spending and average delay.
-2. On **Delay Analysis**, clear the filters. Compare the container averages with the parcel averages. Select one city or division and check whether the same pattern holds in the histogram.
-3. On **Forecasting by Mode**, select one container mode and inspect the monthly line. Switch to air freight to see how the seasonal pattern changes. Use this history as a starting point for planning. A forward budget also needs planned shipments and contracted rates.
-4. Use the information button for **Data, Terms & Definitions** and the back button to return.
+Open the file in Power BI Desktop to explore the filters. Select any screenshot below to view it at full size.
+
+### Transportation Cost Overview
+
+[![Transportation costs by site, shipping mode and region](pbi/overview.png)](pbi/overview.png)
+
+Container shipments accounted for 84% of transportation costs. Louisville had the highest total at $1.24 billion. Select a year to compare the regional breakdown.
+
+### Delay Analysis
+
+[![Average invoice delays and five-day distributions by shipping mode](pbi/delay.png)](pbi/delay.png)
+
+Invoices arrived an average of 60.5 days after shipping for less-than-container loads, compared with 30.6 days for full containers. Filter by site or division to see how the gap changes.
+
+### Forecasting by Mode
+
+[![Standard Air monthly costs for 2022 through 2024 and the 2025 forecast](pbi/forecast.png)](pbi/forecast.png)
+
+With **Standard Air** selected, the solid line shows monthly costs from 2022 through 2024. The dashed line shows the 2025 forecast. The shaded band marks the 95% confidence interval.
+
+Select the information icon in the report to open **Data, Terms & Definitions** for the glossary, data sources and forecast method.
 
 ## Run the project locally
 
